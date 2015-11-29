@@ -9,4 +9,4 @@ When I first started to learn OpenCASCADE, I was really surprised how little lea
 The tutorial series is being written and tested in Ubuntu 15.10. However, both OpenCASCADE and the components I use during the tutorial are supposed to be cross platform, meaning that everything should work on Windows as well.
 
 ### What if I am a Windows user?
-The quick and easy way would be to install an Ubuntu OS inside a Virtualbox on your Windows, e.g. following [this guide.](http://www.psychocats.net/ubuntu/virtualbox) This would give you access to a fully functioning Ubuntu operating system.
+The quick and easy way would be to install an Ubuntu OS inside a Virtualbox on your Windows, e.g. following [this guide.](http://www.psychocats.net/ubuntu/virtualbox) This would give you access to a fully functioning Ubuntu operating system. Make sure you also [install the guest additions](http://askubuntu.com/questions/22743/how-do-i-install-guest-additions-in-a-virtualbox-vm), so that you will have access to 3D acceleration.
