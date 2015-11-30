@@ -5,12 +5,13 @@ under this operating system.
 
 ##Ubuntu system - easy installation
 The tutorials require the following packages:
-* OpenCASCADE community edition.
-* FreeCAD
-* CMAKE
-* GIT
+* [OpenCASCADE community edition.](https://github.com/tpaviot/oce)
+* [FreeCAD](http://www.freecadweb.org/)
+* [CMAKE](https://cmake.org/)
+* GIT - you know what this is :)
 
-I am going to use Eclipse as development environment with the eGIT plugin, but you are free to follow the tutorials in any IDE of your choice.
+I am going to use [Eclipse](https://eclipse.org/cdt/) as development environment with the 
+[EGit](http://www.eclipse.org/egit/?gclid) plugin, but you are free to follow the tutorials in any IDE of your choice.
 
 ### Installing the prerequisutes
 In your Ubuntu, open up a terminal window and first install OpenCASCADE community edition:
