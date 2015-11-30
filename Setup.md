@@ -3,7 +3,7 @@
 The tutorials are actively developed under Ubuntu 15.10, therefore it is recommended to follow them
 under this operating system.
 
-##Ubuntu system
+##Ubuntu system - easy installation
 The tutorials require the following packages:
 * OpenCASCADE community edition.
 * FreeCAD
@@ -17,3 +17,28 @@ In your Ubuntu, open up a terminal window and first install OpenCASCADE communit
 <pre>
 sudo apt-get install liboce-*
 </pre>
+
+Then, you can install FreeCAD:
+<pre>
+sudo apt-get install freecad
+</pre>
+
+And CMAKE:
+<pre>
+sudo apt-get install cmake-qt-gui
+</pre>
+
+If you decide to use Eclipse for development, you can install it by:
+<pre>
+sudo apt-get install eclipse-cdt
+</pre>
+After Installing Eclipse, you might want to install the eGIT plugin, so that you can clone the OccTutorial repository. To do so, start Eclipse
+and go to _Help->Install new software..._ In the window that opens, press _Add..._ (next to _Work with..._) to add the eGIT repository. Give the name eGIT
+for example and the following URL:
+<pre>
+http://download.eclipse.org/egit/updates
+</pre>
+![Installing git in eclipse](1eclipseSetupGIT.png)
+
+After adding the eGIT repo, select _Eclipse Git Team Provider_, click _Next..._ and install the team provider plugin. You might have to restart Eclipse after the
+installation is done.
