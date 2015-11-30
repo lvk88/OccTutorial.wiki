@@ -101,4 +101,5 @@ As the text suggests, a simple box shape with a hole inside was built by the pro
 launch FreeCAD, and open up the file. The file is located in:
 <pre>
 [path_to_your_build]/bin/boxWithHole.stp
+</pre>
 Well done, you are all set to follow the tutorials of OpenCASCADE!
