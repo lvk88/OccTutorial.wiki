@@ -43,6 +43,7 @@ http://download.eclipse.org/egit/updates
 After adding the eGIT repo, select _Eclipse Git Team Provider_, click _Next..._ and install the team provider plugin. You might have to restart Eclipse after the
 installation is done.
 
+##Cloning the Git repository in Eclipse
 After Eclipse is restarted, you can open up the Git perspective in _Window->Open perspective...->Other->GIT_. In the GIT perspective, choose _Clone existing repository_
 and insert the following URI:
 <pre>
@@ -58,10 +59,46 @@ In a terminal window. Select the directoy where the repository is checked out in
 Sources:  /home/laszlo/workspace/OccTutorial
 Build:    /home/laszlo/workspace/OccTutorial_build
 </pre>
+![CMAKE settings](6cmakesetup.png)
 Click configure, select Eclipse CDT as the IDE environment, then OK. After this, you can set the build type to your choice:
 <pre>
 DEBUG
 RELEASE
 RELWITHDEBINFO
 </pre>
-I usually use RELWITHDEBINFO.
+I usually use RELWITHDEBINFO. After this is set, click _Generate_ and you can exit CMAKE.
+![CMAKE setup](7cmakefinished.png)
+
+##Adding the CMAKE-generated project in Eclipse
+In Eclipse, go to _File->Import->Existing project into workspace_. In the window, select the build directory (e.g. in my case /home/laszlo/OccTutorial_build)
+and click Finish. The project is now imported in Eclipse, and you can start working. On the right side of the screen, in the _Make target_ tab, 
+you can click the target _all_, which will build all the tutorial executables. 
+
+To run one of the executables, you can either open up a command line and run from there, or in the Project explorer (left side of the screen) open up the "Binaries" subsection in the tree, and right click one of the executables, then choose _Run as->Local C/C++ application_. For example, to run Chapter 0:
+![run chapter 0]( 10runchapter0.png)
+If you run Chapter 0, in the _Console_ tab (bottom part of the screen), you will see some output, something like this:
+<pre>
+------- OpenCASCADE Tutorial by Laszlo Kudela -------
+------- Chapter 0: Demonstrative example      -------
+
+*******************************************************************
+******        Statistics on Transfer (Write)                 ******
+
+*******************************************************************
+******        Transfer Mode = 0  I.E.  As Is       ******
+******        Transferring Shape, ShapeType = 0                      ******
+** WorkSession : Sending all data
+ Step File Name : boxWithHole.stp(434 ents)  Write  Done
+Created box with hole, file is written to boxWithHole.stp
+Volume of the model is: 401825.22957532
+Center of mass is: 1.3218306535823e-15 1.7691071874277e-16 25
+Matrix of inertia: 
+485040448.28267-4.4244453128079e-09-7.6761352829635e-09
+-4.4244453128079e-09485040448.28267-5.3077981699738e-09
+-7.6761352829635e-09-5.3077981699738e-09802653717.57562
+</pre>
+As the text suggests, a simple box shape with a hole inside was built by the program, and a STEP file output was produced. To have a look on it, you can
+launch FreeCAD, and open up the file. The file is located in:
+<pre>
+[path_to_your_build]/bin/boxWithHole.stp
+Well done, you are all set to follow the tutorials of OpenCASCADE!
